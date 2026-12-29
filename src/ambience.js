@@ -112,7 +112,7 @@ export function ambience() {
       const delta = Math.abs(d - previous);
       if (delta >= 0.77) {
         previous = d;
-        if (delta < 2.2) step();
+        if (delta < 2.2 && !where.includes('索道上空')) step();
       }
     },
   };
