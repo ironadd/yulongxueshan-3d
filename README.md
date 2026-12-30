@@ -1,8 +1,13 @@
-# 玉龙雪山 · 中国山岳三维志
+# 玉龙雪山 · 中国山岳三维志 ｜ Jade Dragon Snow Mountain
 
-[在线游览](https://ironadd.github.io/yulongxueshan-3d/) · [下载 Blender 和 GLB](https://github.com/ironadd/yulongxueshan-3d/releases/latest/download/yulongxueshan-3d-models.zip) · [地形数据许可](public/DATA.txt)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/yulongxueshan-3d/)**　·　[模型下载 · Blender + GLB](https://github.com/ironadd/yulongxueshan-3d/releases/latest/download/yulongxueshan-3d-models.zip)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
 
-![玉龙雪山冰川公园的 4506 标志与远处雪峰，场景渲染](docs/preview.jpg)
+沿冰川公园木栈道登 4680 观景台，从索道上空飞向蓝月谷。<br>
+[Fly above the cable car line](https://ironadd.github.io/yulongxueshan-3d/#aerial/walk/4/0) from the snow slopes toward the forest. Switch to the glacier walk at the upper station or visit the four lakes of Blue Moon Valley.
+
+[![玉龙雪山冰川公园的 4506 标志与远处雪峰，场景渲染](docs/preview.jpg)](https://ironadd.github.io/yulongxueshan-3d/)
+
+[地形数据许可](public/DATA.txt)
 
 从索道上站看向玉龙雪山，木步道在雪坡上折返，通向海拔 4,680 米的观景台。沿钢索向下，雪坡逐渐变成林地。山下的白水河在蓝月谷连成四片湖面。
 
@@ -64,3 +69,21 @@ The organisations in charge of the Copernicus programme by law or by delegation 
 
 © OpenStreetMap contributors. https://www.openstreetmap.org/copyright
 索道上下站、主峰、湖区相对位置按公开地图核对。地图数据库依据 Open Database License (ODbL) 1.0 许可。项目中的栈道、湖岸和山体由模型程序生成。
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/meilixueshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/meilixueshan.webp" alt="梅里雪山 · Meili Snow Mountains"><br><strong>梅里雪山</strong><br><sub>Meili Snow Mountains</sub></a><br><a href="https://github.com/ironadd/meilixueshan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/gonggashan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/gonggashan.webp" alt="贡嘎山 · Mount Gongga"><br><strong>贡嘎山</strong><br><sub>Mount Gongga</sub></a><br><a href="https://github.com/ironadd/gonggashan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/huanglong-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/huanglong.webp" alt="黄龙 · Huanglong"><br><strong>黄龙</strong><br><sub>Huanglong</sub></a><br><a href="https://github.com/ironadd/huanglong-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
